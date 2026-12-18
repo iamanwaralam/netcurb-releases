@@ -14,6 +14,11 @@
   <a href="https://github.com/iamanwaralam/netcurb-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/iamanwaralam/netcurb-releases/total?color=2952CC"></a>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-deb%20%7C%20rpm%20%7C%20Arch-2952CC">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-2952CC">
+  <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-2952CC">
+</p>
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.techsavvyhelp.netcurb"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
 </p>
 
 <p align="center">
@@ -27,10 +32,11 @@
 | Ubuntu 24.04+, Debian 13+, Kali, Linux Mint 22+, Pop!_OS 24.04+ | [**netcurb_1.1.2_amd64.deb**](https://github.com/iamanwaralam/netcurb-releases/releases/download/linux-v1.1.2/netcurb_1.1.2_amd64.deb) |
 | Fedora, RHEL / Rocky / Alma 9+ | [**netcurb-1.1.2-1.x86_64.rpm**](https://github.com/iamanwaralam/netcurb-releases/releases/download/linux-v1.1.2/netcurb-1.1.2-1.x86_64.rpm) |
 | Arch, Manjaro, EndeavourOS | [**netcurb-1.1.2-1-x86_64.pkg.tar.zst**](https://github.com/iamanwaralam/netcurb-releases/releases/download/linux-v1.1.2/netcurb-1.1.2-1-x86_64.pkg.tar.zst) |
+| Android 8.0+ | [**Google Play**](https://play.google.com/store/apps/details?id=com.techsavvyhelp.netcurb) |
 | Windows 10 / 11 (64-bit) | [**Microsoft Store**](https://apps.microsoft.com/detail/9NRSVQMXJ23W) (recommended) or `winget install 9NRSVQMXJ23W` · installer: [Netcurb-1.1.2.msi](https://github.com/iamanwaralam/netcurb-releases/releases/download/windows-v1.1.2/Netcurb-1.1.2.msi) |
 
 All versions and checksums: [Releases](https://github.com/iamanwaralam/netcurb-releases/releases).
-**Android** is coming to Google Play, and **macOS** later.
+**macOS** is coming later.
 
 ## Features
 
@@ -127,6 +133,18 @@ distribution. Each step is one command: copy it, paste it into the terminal, pre
 </details>
 
 <details>
+<summary><b>Android 8.0+</b> (Google Play)</summary>
+
+1. Open [**Netcurb on Google Play**](https://play.google.com/store/apps/details?id=com.techsavvyhelp.netcurb) and tap **Install**.
+2. Open Netcurb and read the short intro. Tap **I understand, continue**, then **OK** when Android asks to set up a
+   VPN connection. Netcurb's VPN is local: blocked apps' traffic is dropped on your phone, never sent anywhere.
+3. Each app has a **Wi-Fi** and a **Mobile data** switch. Turn one off to block that app on that network.
+
+On Android, Netcurb uses Android's VPN feature, so it can't run at the same time as another VPN app.
+
+</details>
+
+<details>
 <summary><b>Windows 10 / 11</b> (Microsoft Store or .msi)</summary>
 
 **Recommended: Microsoft Store.** Signed by Microsoft (no SmartScreen warning) and updates automatically.
@@ -160,7 +178,7 @@ Smart App Control). A signed installer is planned.
 <kbd>Y</kbd> when pacman asks to remove `netlock`). Your blocked apps carry over; open Netcurb and turn the firewall on
 once more.
 
-**Updating to a newer Netcurb:** the Microsoft Store version updates itself. For the other packages, download the new package from [Releases](https://github.com/iamanwaralam/netcurb-releases/releases)
+**Updating to a newer Netcurb:** the Google Play and Microsoft Store versions update themselves. For the other packages, download the new package from [Releases](https://github.com/iamanwaralam/netcurb-releases/releases)
 and install it with the same command as above.
 
 ## How to use
@@ -175,6 +193,11 @@ and install it with the same command as above.
 To allow an app again, tap its switch, or turn the firewall off.
 
 ## Requirements
+
+**Android**
+
+- Android 8.0 or newer
+- No other VPN app connected at the same time (Android allows one VPN)
 
 **Linux**
 
