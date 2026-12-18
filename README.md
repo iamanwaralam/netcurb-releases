@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.techsavvyhelp.netcurb"><img alt="Get it on Google Play" src="images/google-play-badge.png" height="56"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.techsavvyhelp.netcurb"><img alt="Get it on Google Play" src="images/google-play-badge.png" width="200"></a>
   &nbsp;
-  <a href="https://apps.microsoft.com/detail/9NRSVQMXJ23W?mode=direct"><img alt="Download from the Microsoft Store" src="images/microsoft-store-badge.svg" height="56"></a>
+  <a href="https://apps.microsoft.com/detail/9NRSVQMXJ23W?mode=direct"><img alt="Download from the Microsoft Store" src="images/microsoft-store-badge.png" width="200"></a>
 </p>
 
 <p align="center">
